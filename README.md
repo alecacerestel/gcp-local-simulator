@@ -1,6 +1,6 @@
 # GCP Services Local Simulator
 
-A free, offline simulator for learning Google Cloud Platform services without costs or cloud credentials.
+offline simulator for learning Google Cloud Platform services without costs or cloud credentials.
 
 ## What This Project Does
 
@@ -10,11 +10,6 @@ This project provides a complete local simulation of Google Cloud Platform servi
 - **Practice and experiment** with BigQuery, BigTable, and Infrastructure services
 - **Generate and analyze data** using SQLite databases instead of cloud databases
 - **Simulate cloud infrastructure** including VMs, networks, and storage buckets
-- **Work completely offline** with no internet connection required
-
-Perfect for students, developers learning cloud technologies, and anyone who wants to understand GCP services before deploying to production.
-
-## Two Versions Available
 
 ## Two Versions Available
 
@@ -26,12 +21,12 @@ Location: `Python-for-GCP-main/`
 - Needs credentials (key.json file)
 - Requires internet connection
 
-### Version 2: Local Version (Recommended for Learning)
+### Version 2: Local Version
 Location: `Local_Version/`
 
-- 100% Free - No costs
+- 100% Free
 - No credentials needed
-- Works offline - No internet needed
+- Works offline
 
 ## Quick Start - Local Version
 
@@ -96,15 +91,3 @@ Python_for_GCP/
         ├── compute_operations/
         └── Infra_with_python/
 ```
-
-## Which Version Should You Use?
-
-**For Learning:** Use the Local Version (`Local_Version/`)
-- No costs involved
-- Learn all concepts safely
-- Practice without limits
-
-**For Production:** Use the GCP Version (`Python-for-GCP-main/`)
-- When you have budget
-- When you need real cloud infrastructure
-- When you're ready for deployment
