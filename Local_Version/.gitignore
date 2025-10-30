@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Bases de datos generadas
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de datos generados
+data/
+
+# JSON de infraestructura
+infrastructure_state.json
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Entornos virtuales
+venv/
+env/
+ENV/
